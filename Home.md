@@ -13,7 +13,10 @@ Welcome to the mm-2do-d3-collapsible-tree wiki!
 заметки
 поддержка картинок в заметках
 
+![https://github.com/Frozman/mm-2do-d3-collapsible-tree/raw/master/tasks.svg](https://github.com/Frozman/mm-2do-d3-collapsible-tree/raw/master/tasks.svg)
 
+
+![](https://github.com/Frozman/mm-2do-d3-collapsible-tree/blob/e58beba85f58967000e03bd5761ce8cea2feb58b/Collapsible%20Tree%20(1).png)
 ПРИМЕРЫ
 
 1
@@ -25,5 +28,5 @@ http://mofas.github.io/mindMap/dist/index.html
 редактирование/удаление
 
 3
-еще примеры по размеру и цвету:
 https://adeelk93.github.io/collapsibleTree/
+еще примеры по размеру и цвету
